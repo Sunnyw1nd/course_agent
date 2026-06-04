@@ -1,0 +1,60 @@
+# ===== Secrets / env =====
+.env
+.env.*
+!.env.example
+client/student.env
+
+# ===== Certificates (never commit generated certs or private keys) =====
+certs/*
+!certs/.gitkeep
+client/ca.crt
+certs/*.key
+certs/*.crt
+certs/*.pem
+certs/*.p12
+certs/*.pfx
+certs/*.csr
+certs/*.srl
+certs/*.cnf
+
+# ===== Vector store / artifacts =====
+vector_store/
+*.faiss
+*.pkl
+*.npy
+
+# ===== Logs / runtime data =====
+data/question_logs.jsonl
+data/questions.jsonl
+test.csv
+students.csv
+*.log
+
+# ===== Local packages / archives =====
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ===== venv =====
+.venv/
+venv/
+ENV/
+
+# ===== IDE =====
+.vscode/
+.idea/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
